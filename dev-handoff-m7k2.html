@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>MaagapEd Marketing Site: Developer Handoff</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .doc { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+    .doc h1 { color: var(--teal-900); }
+    .doc h2 { color: var(--teal-700); margin-top: 34px; }
+    .doc code { background: var(--teal-50); padding: 1px 6px; border-radius: 4px; }
+    .doc table { border-collapse: collapse; width: 100%; }
+    .doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; font-size: 0.92rem; }
+    .doc li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <main class="doc">
+    <h1>Developer Handoff: maagaped-home</h1>
+    <p>This page is intentionally unlisted and <code>noindex</code>. It is
+    the complete instruction set for whoever maintains this site.</p>
+
+    <h2>What This Is</h2>
+    <p>Static marketing site for MaagapEd on GitHub Pages, bound to
+    <code>www.maagaped.com</code> via the <code>CNAME</code> file. It is
+    deliberately separate from the application repo
+    (<code>ydar996/maagaped</code>) and from the app at
+    <code>demo.maagaped.com</code>.</p>
+
+    <h2>Repo Layout</h2>
+    <table>
+      <tr><th>File</th><th>Notes</th></tr>
+      <tr><td><code>index.html</code></td><td>Home; carries the JSON-LD SoftwareApplication block</td></tr>
+      <tr><td><code>features.html</code>, <code>about.html</code>, <code>contact.html</code></td><td>Content pages; shared header/footer block</td></tr>
+      <tr><td><code>styles.css</code></td><td>All styling; no build, no framework</td></tr>
+      <tr><td><code>sitemap.xml</code></td><td>Every public page; update on add/rename/remove</td></tr>
+      <tr><td><code>robots.txt</code></td><td>Allow all, sitemap pointer</td></tr>
+      <tr><td><code>CNAME</code></td><td><code>www.maagaped.com</code>. Never delete</td></tr>
+      <tr><td><code>dev-handoff-m7k2.html</code>, <code>readme-m7k2.html</code></td><td>noindex, unlinked</td></tr>
+    </table>
+
+    <h2>Rules</h2>
+    <ol>
+      <li>No build step, no framework, no npm. Plain HTML/CSS.</li>
+      <li>Unique <code>&lt;title&gt;</code> and <code>&lt;meta name="description"&gt;</code> per page; one <code>&lt;h1&gt;</code> per page.</li>
+      <li>Every page keeps a working link to <code>https://demo.maagaped.com</code>.</li>
+      <li>Update <code>sitemap.xml</code> on every page add or rename.</li>
+      <li>Handoff and readme pages stay <code>noindex</code> and unlinked.</li>
+      <li>No em or en dashes in copy; Title Case headings.</li>
+      <li>Collaborators get this repo only, never the app repo or the server.</li>
+    </ol>
+
+    <h2>Infrastructure</h2>
+    <ul>
+      <li>Pages source: <code>main</code> root; pushes publish in under a minute.</li>
+      <li>DNS (Namecheap): <code>www</code> CNAME to
+      <code>ydar996.github.io</code>. Apex <code>maagaped.com</code> A record
+      points at the Droplet, where Caddy 301s to
+      <code>https://www.maagaped.com</code>.</li>
+      <li>Local preview: open <code>index.html</code> or run
+      <code>python -m http.server</code>.</li>
+    </ul>
+  </main>
+</body>
+</html>

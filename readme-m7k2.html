@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>maagaped-home Readme (Rendered)</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .doc { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+    .doc h1 { color: var(--teal-900); }
+    .doc h2 { color: var(--teal-700); margin-top: 34px; }
+    .doc code { background: var(--teal-50); padding: 1px 6px; border-radius: 4px; }
+    .doc table { border-collapse: collapse; width: 100%; }
+    .doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; font-size: 0.92rem; }
+    .doc li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <main class="doc">
+    <h1>maagaped-home</h1>
+    <p>The public marketing and SEO site for MaagapEd, served at
+    <code>https://www.maagaped.com</code> from GitHub Pages. Separate from
+    the application repo on purpose: copy changes ship in seconds and
+    collaborators never touch app code or servers. This page is the
+    README rendered in a browser; it is <code>noindex</code> and unlinked.</p>
+
+    <h2>Structure</h2>
+    <table>
+      <tr><th>File</th><th>Purpose</th></tr>
+      <tr><td><code>index.html</code></td><td>Home page</td></tr>
+      <tr><td><code>features.html</code></td><td>Feature detail</td></tr>
+      <tr><td><code>about.html</code></td><td>About MaagapEd / Work Chop Inc</td></tr>
+      <tr><td><code>contact.html</code></td><td>Contact routes</td></tr>
+      <tr><td><code>styles.css</code></td><td>Shared styles</td></tr>
+      <tr><td><code>sitemap.xml</code></td><td>Every public page</td></tr>
+      <tr><td><code>robots.txt</code></td><td>Allow all + sitemap pointer</td></tr>
+      <tr><td><code>CNAME</code></td><td>www.maagaped.com; never delete</td></tr>
+    </table>
+
+    <h2>App Links Contract</h2>
+    <ul>
+      <li>Live demo / sign in: <code>https://demo.maagaped.com</code></li>
+      <li>Contact for access codes: <code>contact.html</code> /
+      <code>support@eworkchop.com</code></li>
+    </ul>
+    <p>The demo opens with a workspace access code issued by Work Chop
+    Inc; there is no public self-register link.</p>
+
+    <h2>SEO Requirements</h2>
+    <ul>
+      <li>Unique <code>&lt;title&gt;</code> and <code>&lt;meta name="description"&gt;</code> per page</li>
+      <li>Canonical link to the page's own <code>www.maagaped.com</code> URL</li>
+      <li>Open Graph tags, exactly one <code>&lt;h1&gt;</code>, alt text on images</li>
+      <li>JSON-LD SoftwareApplication block on the home page; keep and update it</li>
+    </ul>
+
+    <h2>DNS and Hosting</h2>
+    <ul>
+      <li>GitHub Pages serves <code>main</code> root; <code>CNAME</code> binds
+      <code>www.maagaped.com</code>; HTTPS is automatic once DNS resolves.</li>
+      <li>Namecheap: <code>www</code> CNAME to <code>ydar996.github.io</code>;
+      apex stays an A record to the Droplet where Caddy 301s to www.</li>
+      <li><code>demo.maagaped.com</code> is the application on the Droplet.</li>
+    </ul>
+
+    <h2>Editing</h2>
+    <ul>
+      <li>No build step. Edit HTML, commit, push to <code>main</code>.</li>
+      <li>Local preview: open <code>index.html</code> or run
+      <code>python -m http.server</code>.</li>
+      <li>House style: no em or en dashes; Title Case headings.</li>
+    </ul>
+  </main>
+</body>
+</html>
