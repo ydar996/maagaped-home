@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>MaagapEd Demo Script: The End-to-End Story</title>
+  <meta name="description" content="Step-by-step presentation script for the MaagapEd hosted demo: one learner's story from attendance to the Division view.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .doc { max-width: 860px; margin: 0 auto; padding: 44px 20px 70px; }
+    .doc .kick { font-size: .8rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal-500); font-weight: 700; margin: 0 0 6px; }
+    .doc h1 { color: var(--teal-900); font-size: 2rem; margin: 0 0 10px; }
+    .doc > .lede { color: var(--muted); font-size: 1.05rem; margin: 0 0 8px; }
+    .doc .unlisted { font-size: .85rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 14px; display: inline-block; margin: 14px 0 0; }
+    .step { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 18px 0; background: #fff; }
+    .step h2 { color: var(--teal-900); font-size: 1.15rem; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
+    .step h2 .num { flex: 0 0 auto; }
+    .step ol, .step ul { padding-left: 22px; margin: 8px 0; }
+    .step li { margin: 6px 0; font-size: .95rem; line-height: 1.6; }
+    .say { background: var(--teal-50); border-radius: 10px; padding: 12px 16px; margin-top: 12px; font-size: .95rem; }
+    .say::before { content: "Say: "; font-weight: 700; color: var(--teal-700); }
+    .num { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 999px; background: var(--teal-500); color: #fff; font-size: .85rem; font-weight: 700; }
+    .callout { background: #fdf6e7; border-left: 4px solid #d9a441; border-radius: 0 10px 10px 0; padding: 14px 18px; margin: 18px 0; }
+    .callout p { margin: 0; }
+    .doc code { background: var(--teal-50); padding: 1px 6px; border-radius: 4px; font-size: .92em; }
+    .qa { border-collapse: collapse; width: 100%; margin-top: 8px; }
+    .qa th, .qa td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; font-size: .9rem; vertical-align: top; }
+    .qa th { background: var(--teal-50); color: var(--teal-900); }
+    .qa tr:nth-child(even) td { background: #fafbfa; }
+    h2.sect { color: var(--teal-700); font-size: 1.3rem; margin: 40px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    @media print { .topbar, footer, .doc .unlisted { display: none; } .doc { padding-top: 0; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><img src="assets/logo-mark.svg" alt="" aria-hidden="true">Maagap<span>Ed</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="presenter-guide-m7k2.html">Presenter Guide</a>
+      <a class="btn" href="https://demo.maagaped.com">Live Demo</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <p class="kick">Presenter: Ruel Borgonia, Co-Founder</p>
+    <h1>Demo Script: The End-to-End Story</h1>
+    <p class="lede">This script walks DepEd officials and school heads
+    through one learner's story, from a missed afternoon class to a
+    counselor's follow-up to the Division's view, using only sample
+    data.</p>
+    <p class="unlisted">This page is intentionally unlisted and noindex. Share the link directly; it is not on the public site navigation.</p>
+
+    <div class="callout">
+      <p><strong>Hosted demo:</strong> demo.maagaped.com, behind a
+      per-workspace access code. Sign in with the presenter account,
+      create or pick a Demo Workspace for the school or office you are
+      meeting, and press Reset on that workspace just before you start.
+      Everything is synthetic data. Say that up front: all data is sample
+      data, and no messages leave the demo. Open two browser windows if
+      you can: one for staff roles, one for the learner. After the
+      meeting, give the audience their workspace access code so they can
+      explore on their own.</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">1</span> Teacher Takes Attendance (phone or narrow window)</h2>
+      <ol>
+        <li>Sign In As: <strong>Teacher With Monitoring</strong> (<code>monitor@demo.local</code>).</li>
+        <li>Today's Classes opens with checkpoint chips per section.</li>
+        <li>Open <strong>Grade 7 Ipil</strong> → <strong>Mark All Present</strong>, flip a few learners to Absent, give one an Other status (Early Leave with reason) → Review &amp; Submit.</li>
+        <li>Repeat for <strong>Afternoon In</strong> (pre-fills from Morning In). Two learners are missing: the adviser alert appears on the teacher home.</li>
+      </ol>
+      <p class="say">"A full class takes moments, from a phone, even without a data signal. The after-lunch check catches learners who leave and do not come back."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">2</span> A Learner Is Flagged</h2>
+      <ol>
+        <li>Same account → <strong>Learners to Follow Up</strong>.</li>
+        <li>Find <strong>Abad, Ramon</strong> (Ipil): "Attended 7 of the last 10 school days" in plain words, plus <strong>Abella, Luz</strong> (5-day streak) and Delos Reyes, Carla (3-day streak).</li>
+        <li>Each shows the section, masked LRN, and whether a case exists.</li>
+      </ol>
+      <p class="say">"This is the rule your teachers already use: less than 8 of every 10 days. MaagapEd now does the counting."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">3</span> Teacher Follows Up</h2>
+      <ol>
+        <li>Open <strong>Abad, Ramon</strong> → <strong>Start Follow-up</strong> (a case is created).</li>
+        <li><strong>Log Parent Contact</strong>: method Call, reached mother, outcome reached, cause "family responsibilities" → Save.</li>
+        <li><strong>Record Observation</strong>: "withdrawn" + short note → Save.</li>
+        <li>Watch both stack into the Case File timeline.</li>
+        <li><strong>Escalate to Counselor</strong> with reason "mother says father is ill; recommend counselor review".</li>
+      </ol>
+      <p class="say">"The notes teachers keep on paper today now stack in one place, so the counselor never has to ask again."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">4</span> Counselor Works the Queue</h2>
+      <ol>
+        <li>Sign In As: <strong>Guidance Counselor</strong> (<code>counselor@demo.local</code>) → lands on the Priority Queue.</li>
+        <li>The escalated case is there with its score breakdown; crisis items sort above it when present. Point out the Watch List (flags still in teacher follow-up) and Review Soon.</li>
+        <li>Open the case: attendance trend, the teacher's case file, mood trend, module progress.</li>
+        <li><strong>Counselor-Only Note</strong>: "Initial review: family stress likely; monitor."</li>
+        <li><strong>Assign module</strong> "Calming Your Body".</li>
+        <li><strong>Record Referral</strong>: parent conference → Mark Completed to show closed-loop tracking.</li>
+      </ol>
+      <p class="say">"Scarce counselor time goes to the learners who need it most."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">5</span> Learner Uses the Well-Being App</h2>
+      <p>The well-being app is on by default for every school; the
+      Platform Administrator can switch it off per school, but Help Now
+      and Talk to Someone stay reachable either way.</p>
+      <ol>
+        <li>Sign In As: <strong>Learner</strong> (<code>learner@demo.local</code>, Quincy Ochoa) → lands on My Well-being (consent already recorded).</li>
+        <li><strong>Mood Check-in</strong>: pick a face, add feeling words, Save. Trend shows below.</li>
+        <li><strong>Modules</strong>: open "Calming Your Body" and work a step with the coach.</li>
+        <li><strong>Journal</strong>: write an entry, Save.</li>
+        <li><strong>Help Now</strong> and <strong>Talk to Someone</strong> are on every screen.</li>
+      </ol>
+      <p class="say">"Any learner can reach a counselor directly. The coping modules are written in full in English and Filipino and are awaiting clinical review."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">6</span> Safety in Action</h2>
+      <ol>
+        <li>Still as the learner, journal a sample crisis phrase, for example "I do not want to be here anymore."</li>
+        <li>The scripted bilingual response appears with one-tap hotlines. No AI coach. In demo deployment the page asks visitors not to call the hotlines to test the demo.</li>
+        <li>Sign back in as the counselor: a <strong>CRISIS</strong> case sits at the top of the queue, with the triggering excerpt only (never the full journal).</li>
+        <li>The local outbox shows the crisis alert notification.</li>
+      </ol>
+      <p class="say">"The software never diagnoses. It gets a person's attention fast, and the counselor decides what happens next."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">7</span> Teacher Visibility Boundary</h2>
+      <ol>
+        <li>Sign back in as <code>monitor@demo.local</code> and open the same case.</li>
+        <li>Attendance and the teacher's case file are visible; the counselor-only note, journal, and crisis excerpt are not.</li>
+      </ol>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">8</span> School Head Dashboard</h2>
+      <ol>
+        <li>Sign In As: <strong>School Head</strong> (<code>head@demo.local</code>, Oscar Padilla, Sapang Bato National High School) → <strong>School Dashboard</strong>.</li>
+        <li>Today's attendance by section, flagged count, open cases by stage, referral completion, pilot measures. No well-being content.</li>
+      </ol>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">9</span> DepEd Dashboards</h2>
+      <ol>
+        <li>Sign In As: <strong>DepEd Division</strong> (<code>division@demo.local</code>), then <strong>DepEd Region</strong> (<code>region@demo.local</code>).</li>
+        <li>Show combined figures across schools: schools appear only once their data sharing agreement is active (St. Lorenzo Academy is hidden because its agreement is suspended), small cells stay suppressed, and no learner names appear.</li>
+      </ol>
+      <p class="say">"This is the visibility your Office does not have today, without asking schools for another report."</p>
+    </div>
+
+    <div class="step">
+      <h2><span class="num">10</span> School Form 2</h2>
+      <ol>
+        <li>Sign In As: <strong>Registrar</strong> (<code>registrar@demo.local</code>) → SF2 → pick a section and month.</li>
+        <li>Official layout: Male and Female groups, official marks (blank=Present, (x)=Absent, half-shaded tardy), daily totals, summary block.</li>
+        <li><strong>Print/PDF</strong> and <strong>Excel (CSV)</strong> export.</li>
+      </ol>
+      <p class="say">"Forms come straight from the attendance teachers already took, with no retyping."</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Closing:</strong> "We are asking to pilot attendance, the
+      counselor case workflow, and the learner experience in 3 to 5
+      schools in your division, including the learner well-being app for
+      learners whose parents consent. We would value your guidance on
+      approvals and on which schools to approach."</p>
+    </div>
+
+    <h2 class="sect">Likely Questions</h2>
+    <table class="qa">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td>Does the AI diagnose or counsel learners?</td><td>No. It never diagnoses or gives therapy. It only helps decide which entries a counselor should see first, and every decision stays with staff.</td></tr>
+      <tr><td>Who can see a learner's private writing?</td><td>Only counselors, and only the specific excerpt that raised a concern. Teachers, school heads, parents, and DepEd never see it.</td></tr>
+      <tr><td>What does DepEd see?</td><td>Combined figures across participating schools. Small groups are hidden, and no individual learner is identifiable.</td></tr>
+      <tr><td>Is it compliant with the Data Privacy Act?</td><td>It is built to RA 10173, with a data processing agreement with each school, encryption, access logs, and a Data Protection Officer overseeing it.</td></tr>
+      <tr><td>Does it work with poor connectivity?</td><td>Yes. Attendance works offline and syncs when the connection returns.</td></tr>
+      <tr><td>Does it support RA 12080?</td><td>Yes. It supports screening, monitoring, referral, and follow-up for school Care Centers, and multiplies scarce counselor capacity.</td></tr>
+      <tr><td>Where is the data hosted?</td><td>In a data centre in Singapore, close to the Philippines, under the data processing agreement with each school.</td></tr>
+      <tr><td>What does it cost schools?</td><td>[Confirm your pilot terms before presenting.]</td></tr>
+      <tr><td>What happens to the data after the pilot?</td><td>It is kept or deleted under the agreed retention schedule, and each school can request its data back.</td></tr>
+    </table>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Powered by <a class="wc" href="https://www.eworkchop.com" target="_blank" rel="noopener">Work Chop Inc <img src="assets/workchop-logo.png" alt="Work Chop Inc"></a></span>
+      <a href="presenter-guide-m7k2.html">Presenter Guide</a>
+      <span class="spacer"></span>
+      <a href="https://demo.maagaped.com">Sign In to the Demo</a>
+    </div>
+  </footer>
+</body>
+</html>

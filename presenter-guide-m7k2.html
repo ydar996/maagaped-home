@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>MaagapEd Presenter Guide</title>
+  <meta name="description" content="How to run the MaagapEd hosted demo: staff sign-in, creating workspace access codes, resetting before a meeting, and troubleshooting.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .doc { max-width: 820px; margin: 0 auto; padding: 44px 20px 70px; }
+    .doc .kick { font-size: .8rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal-500); font-weight: 700; margin: 0 0 6px; }
+    .doc h1 { color: var(--teal-900); font-size: 2rem; margin: 0 0 10px; }
+    .doc > .lede { color: var(--muted); font-size: 1.05rem; margin: 0 0 8px; }
+    .doc .unlisted { font-size: .85rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 14px; display: inline-block; margin: 14px 0 0; }
+    .doc h2 { color: var(--teal-700); font-size: 1.3rem; margin: 40px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    .doc h3 { color: var(--teal-900); font-size: 1.02rem; margin: 22px 0 8px; }
+    .doc p, .doc li { font-size: .97rem; line-height: 1.65; }
+    .doc ol, .doc ul { padding-left: 22px; }
+    .doc li { margin: 7px 0; }
+    .doc code { background: var(--teal-50); padding: 1px 6px; border-radius: 4px; font-size: .92em; }
+    .callout { background: var(--teal-50); border-left: 4px solid var(--teal-500); border-radius: 0 10px 10px 0; padding: 14px 18px; margin: 18px 0; }
+    .callout.warn { background: #fdf6e7; border-left-color: #d9a441; }
+    .callout p { margin: 0; }
+    .num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--teal-500); color: #fff; font-size: .85rem; font-weight: 700; margin-right: 8px; vertical-align: middle; }
+    .pair { display: grid; gap: 14px; grid-template-columns: 1fr; margin: 18px 0; }
+    @media (min-width: 680px) { .pair { grid-template-columns: 1fr 1fr; } }
+    .pair .card h3 { margin: 0 0 6px; }
+    .pair .card p { margin: 0; font-size: .92rem; }
+    @media print { .topbar, footer, .doc .unlisted { display: none; } .doc { padding-top: 0; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><img src="assets/logo-mark.svg" alt="" aria-hidden="true">Maagap<span>Ed</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://demo.maagaped.com/demo-staff">Staff Sign In</a>
+      <a class="btn" href="https://demo.maagaped.com">Live Demo</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <p class="kick">For Ruel Borgonia, Co-Founder</p>
+    <h1>Presenter Guide</h1>
+    <p class="lede">Plain words, no technical terms needed. The demo is at
+    <strong>demo.maagaped.com</strong>. It shows MaagapEd with sample
+    data only: no real learners, no real parents, no real messages.
+    Everything resets itself every night, and you can reset it yourself
+    any time.</p>
+    <p class="unlisted">This page is intentionally unlisted and noindex. Share the link directly; it is not on the public site navigation.</p>
+
+    <h2>Signing In the First Time</h2>
+    <ol>
+      <li>You will receive an email address and a temporary password privately from the Owner. It is also kept in a private file, never in the code or in any document.</li>
+      <li>Open <a href="https://demo.maagaped.com/demo-staff">demo.maagaped.com/demo-staff</a>, the staff sign-in page.</li>
+      <li>Sign in with that email and temporary password.</li>
+      <li>The site asks you to set your own password right away. Choose a new password of at least 10 characters and keep it private. From then on you sign in with your own password.</li>
+    </ol>
+
+    <h2>Creating a Workspace for a School or Office</h2>
+    <p>A Demo Workspace is a private copy of the sample data for the
+    people you are meeting. It has its own access code, so they can
+    explore on their own without seeing or changing anyone else's
+    copy.</p>
+    <ol>
+      <li>Sign in at <code>/demo-staff</code>, then open the <strong>Presenter</strong> console (<code>/presenter</code>).</li>
+      <li>Press <strong>New Workspace</strong>, give it a name the audience recognizes, for example "SDO Laguna", and press <strong>Create</strong>.</li>
+      <li>The workspace appears in your list with its <strong>access code</strong>. That code is what visitors type at the front gate of demo.maagaped.com.</li>
+      <li>Copy the code and keep it with the meeting invite, or write it on a card to hand out.</li>
+    </ol>
+    <div class="callout">
+      <p><strong>That is the whole flow.</strong> Staff sign in at
+      <code>/demo-staff</code>, visitors enter the access code at the
+      front gate. The two doors are different on purpose.</p>
+    </div>
+
+    <h2>Resetting Before a Meeting</h2>
+    <p>Visitors can type into journals and notes while exploring. Reset
+    returns the workspace to its starting story.</p>
+    <ol>
+      <li>In the <strong>Presenter</strong> console, find the workspace and press <strong>Reset</strong>.</li>
+      <li>Wait for the confirmation, usually a few seconds. Do this just before you present so the story begins cleanly.</li>
+      <li>Every workspace also resets by itself at 2 AM Philippine time each night.</li>
+    </ol>
+
+    <h2>Extending or Deleting a Workspace</h2>
+    <ul>
+      <li>Workspaces expire after 30 days by default. If a school is still exploring near the end, open the workspace in the console and press <strong>Extend</strong> to push the expiry forward.</li>
+      <li>When a school or office is done, press <strong>Delete</strong> to remove the workspace and free its slot. Up to 20 workspaces can be active at once.</li>
+      <li>To change the access code, for example if it was shared too widely, press <strong>Rotate Code</strong> and hand out the new code.</li>
+    </ul>
+
+    <h2>During the Presentation</h2>
+    <ul>
+      <li>Follow the <a href="demo-script-m7k2.html">Demo Script</a> step by step. It walks one learner's story from attendance to the Division's view.</li>
+      <li>Use <strong>Sign In As</strong> inside the workspace to switch between the Teacher, Counselor, Learner, School Head, Registrar, and DepEd accounts. The password for every demo account is <code>review-demo</code>.</li>
+      <li>Always remind the audience: it is sample data only, nothing they type is saved after the nightly reset, and no real messages are sent. Ask them not to enter real names.</li>
+      <li>Help Now shows real hotline numbers. Ask visitors not to call them to test the demo.</li>
+    </ul>
+
+    <h2>If Something Breaks</h2>
+    <ol>
+      <li>If a page looks stuck or wrong, reset the workspace first. That fixes almost everything.</li>
+      <li>If the whole site will not load or stays broken after a reset, tell the Owner. The operator page (<code>/operator</code>, Owner only) shows workspace health and errors.</li>
+      <li>If you cannot sign in at all, check you are on the staff page (<code>/demo-staff</code>), not the visitor gate, and that you are using your own password, not the temporary one.</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>Quick checklist before you walk in:</strong> workspace
+      created for this audience, access code written down, Reset pressed,
+      Demo Script open.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Powered by <a class="wc" href="https://www.eworkchop.com" target="_blank" rel="noopener">Work Chop Inc <img src="assets/workchop-logo.png" alt="Work Chop Inc"></a></span>
+      <a href="demo-script-m7k2.html">Demo Script</a>
+      <span class="spacer"></span>
+      <a href="https://demo.maagaped.com">Sign In to the Demo</a>
+    </div>
+  </footer>
+</body>
+</html>
