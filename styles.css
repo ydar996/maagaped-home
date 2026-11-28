@@ -33,7 +33,9 @@ img { max-width: 100%; height: auto; }
 .brand {
   font-weight: 700; font-size: 1.15rem; color: var(--teal-900);
   text-decoration: none; letter-spacing: 0.2px;
+  display: flex; align-items: center; gap: 9px;
 }
+.brand img { height: 30px; width: 30px; }
 .brand span { color: var(--teal-500); }
 .nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
 .nav a {
@@ -136,3 +138,5 @@ footer {
 .footer-inner a { color: var(--muted); text-decoration: none; }
 .footer-inner a:hover { color: var(--teal-700); }
 .footer-inner .spacer { flex: 1; }
+.footer-inner .wc { display: inline-flex; align-items: center; gap: 8px; }
+.footer-inner .wc img { height: 20px; width: auto; }
